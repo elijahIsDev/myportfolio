@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nyxa — Cash & Crypto, One Place</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="wrap navin">
+    <a href="#top" class="logo"><span class="mark"></span>Nyxa</a>
+    <nav class="links" id="menu">
+      <a href="#platform">Product</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#problem">Why Nyxa</a>
+    </nav>
+    <div class="navr">
+      <a href="#pricing" class="txt">Log in</a>
+      <a href="#pricing" class="btn outline sm">Get started <span>↗</span></a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="spot" aria-hidden="true"></div>
+    <div class="matrix" aria-hidden="true"></div>
+    <div class="wrap center">
+      <span class="chip rv"><i></i>New: multi-currency wallets are live</span>
+      <h1 class="rv">All your cash and crypto,<br>finally in one view.</h1>
+      <p class="sub rv">Stop switching between bank apps and exchanges. Nyxa brings every account, card and wallet into one calm dashboard.</p>
+      <div class="ctas rv">
+        <a href="#pricing" class="btn">Open account</a>
+        <a href="#cta" class="btn ghost">Download app</a>
+      </div>
+    </div>
+
+    <!-- dashboard mockup -->
+    <div class="wrap stage">
+      <div class="app" id="app" aria-label="Nyxa dashboard preview">
+        <aside class="side">
+          <div class="alogo"><span class="mark"></span>Nyxa</div>
+          <nav>
+            <a class="on"><i></i>Home</a><a><i></i>Crypto</a><a><i></i>Investments</a>
+            <hr><a><i></i>Cards</a><a><i></i>Payments</a><a><i></i>Recipients</a>
+            <hr><a><i></i>Settings</a><a><i></i>Support</a>
+          </nav>
+        </aside>
+        <div class="amain">
+          <div class="abar">
+            <span class="crumb">Dashboard / <b>Home</b></span>
+            <span class="asearch">Search anything</span>
+            <span class="avatar">E</span>
+          </div>
+          <div class="abal">
+            <div>
+              <small>Total balance</small>
+              <div class="big"><span id="bal">$12,420.22</span> <em>+1.8%</em></div>
+              <small class="dim">Updated just now · 6 accounts</small>
+            </div>
+            <div class="abtns"><span class="mini or">+ Add funds</span><span class="mini">Send</span><span class="mini">Convert</span></div>
+          </div>
+          <div class="assets" id="assets"></div>
+          <div class="charts">
+            <div class="pane">
+              <div class="phead"><span>Portfolio value</span><span class="tabs"><b>1M</b><span>6M</span><span>1Y</span></span></div>
+              <div class="pval">$34,200<small>.00</small></div>
+              <svg class="line" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true">
+                <path class="grid" d="M0 30H400M0 60H400M0 90H400"/>
+                <path id="pline" class="pl"/>
+                <circle id="pdot" r="4" class="pd"/>
+              </svg>
+            </div>
+            <div class="pane">
+              <div class="phead"><span>Monthly spend</span><span class="tabs"><b>2026</b></span></div>
+              <div class="pval">$2,130<small>.40</small></div>
+              <div class="bars" id="bars"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="fade" aria-hidden="true"></div>
+    </div>
+
+    <div class="wrap trusted rv">
+      <p>Trusted by teams at fast-growing companies</p>
+      <div class="logos"><span class="l1">northwind</span><span class="l2">Halcyon</span><span class="l3">QUANTA</span><span class="l4">brightpath</span></div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="sec wrap" id="problem">
+    <h2 class="center rv">Juggling wallets and bank apps?<br><span class="dim">That isn't money management.</span></h2>
+    <p class="sub center rv">Most people spread their money across six or more apps. Each has its own login, its own fees and its own idea of your balance.</p>
+
+    <div class="card wide rv">
+      <div class="ctext"><h3>Scattered access</h3><p>Your money lives in different apps, each with its own interface and data.</p></div>
+      <svg class="net" viewBox="0 0 800 260" aria-hidden="true">
+        <g class="wires">
+          <path d="M400 130C320 130 300 60 210 60"/><path d="M400 130C320 130 300 200 210 200"/>
+          <path d="M400 130C330 130 220 130 120 130"/>
+          <path d="M400 130C480 130 500 60 590 60"/><path d="M400 130C480 130 500 200 590 200"/>
+          <path d="M400 130C470 130 580 130 680 130"/>
+        </g>
+        <g class="pulses">
+          <path d="M400 130C320 130 300 60 210 60"/><path d="M400 130C470 130 580 130 680 130"/><path d="M400 130C480 130 500 200 590 200"/>
+        </g>
+        <g class="nodes">
+          <g transform="translate(210 60)"><circle r="20"/><text y="5">⌂</text></g>
+          <g transform="translate(210 200)"><circle r="20"/><text y="5">₿</text></g>
+          <g transform="translate(120 130)"><circle r="20"/><text y="5">$</text></g>
+          <g transform="translate(590 60)"><circle r="20"/><text y="5">▭</text></g>
+          <g transform="translate(590 200)"><circle r="20"/><text y="5">Ξ</text></g>
+          <g transform="translate(680 130)"><circle r="20"/><text y="5">%</text></g>
+        </g>
+        <g class="core" transform="translate(400 130)"><circle r="44" class="halo"/><circle r="30"/><text y="6">?</text></g>
+      </svg>
+    </div>
+
+    <div class="two">
+      <div class="card rv">
+        <div class="vis fees">
+          <div><span class="ph"></span><b>$12.40</b></div>
+          <div class="hl"><span class="ph"></span><b>−$4.80</b></div>
+          <div><span class="ph"></span><b>$3.15</b></div>
+          <div><span class="ph"></span><b>$0.99</b></div>
+        </div>
+        <h3>Hidden costs</h3><p>Transfer fees and poor exchange rates quietly eat into what you own.</p>
+      </div>
+      <div class="card rv">
+        <div class="vis ctl">
+          <div class="ctlv">$12,420 <em>+1.8%</em></div>
+          <svg viewBox="0 0 200 60" preserveAspectRatio="none"><path d="M0 50 20 40 35 46 55 20 70 34 90 12 105 38 125 28 140 44 160 16 180 30 200 22"/></svg>
+          <div class="ctlbars"><i style="--h:40%"></i><i style="--h:65%"></i><i style="--h:30%"></i><i style="--h:80%"></i><i style="--h:50%"></i><i style="--h:70%"></i><i style="--h:45%"></i></div>
+        </div>
+        <h3>No real control</h3><p>Without the full picture, you can't make clear decisions about your money.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLATFORM -->
+  <section class="sec wrap" id="platform">
+    <div class="split rv">
+      <h2>One platform.<br>Total control.</h2>
+      <p class="sub">Nyxa connects your bank accounts, cards and crypto wallets into one secure dashboard, so you always know where you stand.</p>
+    </div>
+    <div class="feats">
+      <div class="rv"><span class="sq"></span><h3>Unified dashboard</h3><p>See every account and your total net worth in real time.</p></div>
+      <div class="rv"><span class="sq"></span><h3>Instant conversion</h3><p>Swap between cash and crypto at live rates with clear fees.</p></div>
+      <div class="rv"><span class="sq"></span><h3>Smart insights</h3><p>Know where your money goes with automatic spend breakdowns.</p></div>
+      <div class="rv"><span class="sq"></span><h3>Shared access</h3><p>Give a partner or accountant view-only access in one tap.</p></div>
+    </div>
+  </section>
+
+  <!-- FEATURES BENTO -->
+  <section class="sec wrap" id="features">
+    <h2 class="center rv">Built for how money moves now</h2>
+    <p class="sub center rv">Everything you need to hold, move and grow your money, without the noise.</p>
+    <div class="bento">
+      <div class="card tall rv">
+        <div class="vis sec-vis">
+          <svg viewBox="0 0 300 200" aria-hidden="true">
+            <g class="circuit"><path d="M150 100V20M150 100V180M150 100H20M150 100H280M100 100V40H60M200 100V160H240M110 100V170H70M190 100V30H250"/></g>
+            <rect x="110" y="60" width="80" height="80" rx="22" class="lockbox"/>
+            <path d="M138 98v-8a12 12 0 0 1 24 0v8" class="shackle"/>
+            <rect x="133" y="98" width="34" height="26" rx="6" class="body"/>
+          </svg>
+        </div>
+        <h3>Advanced security</h3><p>Bank-grade encryption, device approval and multi-signature wallets keep your assets safe.</p>
+      </div>
+      <div class="card tall rv">
+        <div class="vis stack">
+          <div class="wc w3"><span>Solana</span><b>48.20 SOL</b></div>
+          <div class="wc w2"><span>Ethereum</span><b>2.36 ETH</b></div>
+          <div class="wc w1"><span>US Dollar</span><b>$4,812.50</b></div>
+        </div>
+        <h3>Multi-currency wallets</h3><p>Hold, send and convert dollars, euros, naira and crypto from one place.</p>
+      </div>
+      <div class="card tall rv">
+        <div class="vis xfer">
+          <div class="xa">You</div>
+          <svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20H200" class="xl"/><path d="M0 20H200" class="xp"/></svg>
+          <div class="xb">Ada</div>
+          <div class="xamt">$250.00 · arrived in 2s</div>
+        </div>
+        <h3>Instant transfers</h3><p>Send money to anyone in seconds, with fees shown before you hit send.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="sec wrap" id="pricing">
+    <div class="split rv">
+      <h2>Simple pricing.<br><span class="dim">No surprises.</span></h2>
+      <div class="toggle" role="group" aria-label="Billing period">
+        <button type="button" class="on" data-period="m">Monthly</button>
+        <button type="button" data-period="y">Yearly <em>−20%</em></button>
+      </div>
+    </div>
+    <div class="plans">
+      <div class="plan rv">
+        <h3>Starter</h3><p class="pd">For individuals getting started.</p>
+        <div class="price"><b data-m="0" data-y="0">$0</b><span>/month</span></div>
+        <a href="#cta" class="btn ghost full">Start for free</a>
+        <ul><li>Cash & crypto wallets</li><li>Connect up to 3 accounts</li><li>1% conversion fee</li><li>Mobile app</li><li>3 months of history</li></ul>
+      </div>
+      <div class="plan pro rv">
+        <span class="tagp">Most popular</span>
+        <h3>Pro</h3><p class="pd">For people who move money often.</p>
+        <div class="price"><b data-m="9" data-y="7">$9</b><span>/month</span></div>
+        <a href="#cta" class="btn full">Get Pro</a>
+        <ul><li>Everything in Starter</li><li>Unlimited accounts</li><li>0.5% conversion fee</li><li>Nyxa virtual card</li><li>Priority support</li><li>Full history & exports</li></ul>
+      </div>
+      <div class="plan rv">
+        <h3>Business</h3><p class="pd">For teams and small companies.</p>
+        <div class="price"><b data-m="29" data-y="23">$29</b><span>/month</span></div>
+        <a href="#cta" class="btn ghost full">Talk to sales</a>
+        <ul><li>Everything in Pro</li><li>Up to 10 team members</li><li>Shared & view-only access</li><li>Accounting exports</li><li>Dedicated manager</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="sec wrap" id="cta">
+    <div class="ctaBox rv">
+      <div class="ctaText">
+        <h2>Take control of your money today.</h2>
+        <p class="sub">Open an account in minutes. No paperwork, no minimum balance.</p>
+        <div class="ctas"><a href="#pricing" class="btn">Open account</a><a href="#cta" class="btn ghost">Download app</a></div>
+      </div>
+      <div class="phone" aria-hidden="true">
+        <div class="pnotch"></div>
+        <small>Total balance</small>
+        <b>$12,420.22</b>
+        <div class="prow"><span>BTC</span><span>$5,120</span></div>
+        <div class="prow"><span>USD</span><span>$4,812</span></div>
+        <div class="prow"><span>ETH</span><span>$2,488</span></div>
+        <span class="pbtn">Send money</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap fin">
+    <a href="#top" class="logo"><span class="mark"></span>Nyxa</a>
+    <nav><a href="#platform">Product</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#problem">Why Nyxa</a></nav>
+  </div>
+  <div class="wrap fbot">
+    <span>© 2026 Nyxa. Concept designed & built by <a href="https://x.com/httpsElijahcode">Elijah Savior</a>.</span>
+    <span>Nyxa is fictional. All figures and company names are sample data.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

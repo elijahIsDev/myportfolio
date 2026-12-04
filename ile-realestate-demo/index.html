@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ilé — Homes & Spaces in Lagos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HERO -->
+<section class="heroWrap" id="top">
+  <div class="hero" id="hero">
+    <img class="layer sky" src="images/hero-sky.svg" alt="">
+    <div class="layer word" id="word" aria-hidden="true">Ilé</div>
+    <img class="layer house" id="house" src="images/hero-house.svg" alt="Modern two-storey house with glowing glass walls beside a pool at dusk">
+
+    <header class="nav">
+      <a href="#top" class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12M8 21v-7h3v7M13 21v-9h3v9"/></svg>Ilé</a>
+      <nav class="links" id="menu"><a href="#top" class="on">Home</a><a href="#about">About</a><a href="#catalog">Properties</a><a href="#process">How we work</a><a href="#contact">Contact</a></nav>
+      <a href="#contact" class="glassbtn hide-m">Book a visit <span>↗</span></a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </header>
+
+    <div class="hbot">
+      <p class="intro">Discover modern homes and workspaces across Lagos, designed for comfort and chosen with care. Ilé connects you with spaces that make everyday life better.</p>
+      <div class="clients"><span class="av">AO</span><span class="av">TK</span><span class="av">IM</span><p><b>1,200+</b><br>Happy clients</p></div>
+      <div class="side">
+        <button class="thumb on" type="button" data-i="0" aria-label="Show Aurora Residence"><img src="images/hero-house.svg" alt=""></button>
+        <button class="thumb" type="button" data-i="1" aria-label="Show Palm Court Villa"><img src="images/cat-villas.svg" alt=""></button>
+        <div class="lcard">
+          <b id="lname">Aurora Residence</b>
+          <span id="laddr">12 Admiralty Way, Lekki Phase 1</span>
+          <div class="lmeta" id="lmeta"><span>5 beds</span><span>4 baths</span><span>₦450M</span></div>
+          <a href="#contact" class="dark">Explore property</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main>
+  <!-- ABOUT -->
+  <section class="wrap sec about" id="about">
+    <div class="rv">
+      <h2>About us</h2>
+      <p>Ilé is a Lagos real estate agency helping families, founders and companies find the right space, from apartments in Yaba to villas in Ikoyi and offices on the Island. We handle the search, viewings, negotiation and paperwork, so you can focus on moving in.</p>
+    </div>
+    <div class="stats rv">
+      <div><b data-n="10" data-s="+">0</b><span>Years in the market</span></div>
+      <div><b data-n="1200" data-s="+">0</b><span>Successful deals</span></div>
+      <div><b data-n="4000" data-s="+">0</b><span>Verified listings</span></div>
+      <div><b data-n="95" data-s="%">0</b><span>Satisfied clients</span></div>
+    </div>
+  </section>
+
+  <!-- PARTNERS -->
+  <section class="partners" aria-label="Partners">
+    <div class="mq"><div class="mqt">
+      <span>◆ Coastline Homes</span><span>✳ Brightfield</span><span>● Meridian Bank</span><span>▲ Oakridge Legal</span><span>◐ Northgate</span><span>■ Atlas Interiors</span>
+      <span aria-hidden="true">◆ Coastline Homes</span><span aria-hidden="true">✳ Brightfield</span><span aria-hidden="true">● Meridian Bank</span><span aria-hidden="true">▲ Oakridge Legal</span><span aria-hidden="true">◐ Northgate</span><span aria-hidden="true">■ Atlas Interiors</span>
+    </div></div>
+  </section>
+
+  <!-- CATALOG -->
+  <section class="wrap sec catalog" id="catalog">
+    <div class="ctext rv">
+      <h2>Property<br>catalogue</h2>
+      <p>A wide selection of verified homes and spaces across Lagos.</p>
+      <div class="arrows">
+        <button type="button" id="prev" aria-label="Previous">‹</button>
+        <button type="button" id="next" class="dk" aria-label="Next">›</button>
+      </div>
+    </div>
+    <div class="track" id="track">
+      <a href="#contact" class="pcard rv"><div class="pimg"><img src="images/cat-apartments.svg" alt="Apartment towers seen from below" loading="lazy"></div><h3>Apartments</h3><span>1,800+ properties</span></a>
+      <a href="#contact" class="pcard rv"><div class="pimg"><img src="images/cat-villas.svg" alt="Villa with glowing windows at sunset" loading="lazy"></div><h3>Villas & houses</h3><span>900+ properties</span></a>
+      <a href="#contact" class="pcard rv"><div class="pimg"><img src="images/cat-offices.svg" alt="Modern office building facade" loading="lazy"></div><h3>Office spaces</h3><span>700+ properties</span></a>
+      <a href="#contact" class="pcard rv"><div class="pimg"><img src="images/cat-land.svg" alt="Aerial view of land plots" loading="lazy"></div><h3>Land plots</h3><span>600+ properties</span></a>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="wrap sec" id="process">
+    <h2 class="rv">How we work</h2>
+    <p class="lead rv">We've made finding a property as simple and transparent as possible.</p>
+    <div class="proc">
+      <div class="pphoto rv">
+        <img src="images/process.svg" alt="Glass tower seen from below" loading="lazy">
+        <a href="#contact" class="badge"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><path id="c" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><text><textPath href="#c">FREE CONSULTATION • FREE CONSULTATION •</textPath></text></svg><span>Free<br>consultation</span></a>
+      </div>
+      <ol class="steps" id="steps">
+        <li class="rv"><i><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></i><div><h3>Free consultation</h3><p>We talk through your needs, budget and timeline, then agree on exactly what to look for.</p></div></li>
+        <li class="rv"><i><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg></i><div><h3>Search & shortlist</h3><p>We only show verified properties that match your budget and goals. No time-wasters.</p></div></li>
+        <li class="rv"><i><svg viewBox="0 0 24 24"><path d="M4 21V9l8-5 8 5v12M9 21v-6h6v6"/></svg></i><div><h3>Viewings & assessment</h3><p>We arrange viewings at times that suit you and give you a full picture of each option.</p></div></li>
+        <li class="rv"><i><svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6"/></svg></i><div><h3>Document verification</h3><p>Our legal partners check titles, C of O and ownership history before you commit a kobo.</p></div></li>
+        <li class="rv"><i><svg viewBox="0 0 24 24"><path d="M3 12l4-4 4 3 3-2 4 3 3-2M7 8v8l4 3M17 10v6l-4 3"/></svg></i><div><h3>Closing & handover</h3><p>We support you through the contract, payment and key handover, all the way to move-in day.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="wrap sec" id="contact">
+    <div class="contact rv">
+      <div>
+        <h2>Book a free viewing</h2>
+        <p>Tell us what you're looking for and an agent will call you within 24 hours.</p>
+        <ul class="cinfo"><li><b>Office</b>Admiralty Way, Lekki Phase 1, Lagos</li><li><b>Hours</b>Mon to Sat, 9am to 6pm</li></ul>
+      </div>
+      <form class="cform" id="cform" novalidate>
+        <label>Full name<input type="text" id="fname" autocomplete="name" placeholder="Ada Okafor"></label>
+        <label>Phone number<input type="tel" id="fphone" autocomplete="tel" placeholder="+234 801 234 5678"></label>
+        <label>I'm looking for
+          <select id="ftype"><option>Apartment</option><option>Villa or house</option><option>Office space</option><option>Land</option></select>
+        </label>
+        <div class="seg" role="radiogroup" aria-label="Rent or buy">
+          <button type="button" class="on" role="radio" aria-checked="true">Rent</button><button type="button" role="radio" aria-checked="false">Buy</button>
+        </div>
+        <button class="dark full" type="submit">Request a call</button>
+        <p class="fmsg" id="fmsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <a href="#top" class="logo dk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12M8 21v-7h3v7M13 21v-9h3v9"/></svg>Ilé</a>
+  <nav><a href="#about">About</a><a href="#catalog">Properties</a><a href="#process">How we work</a><a href="#contact">Contact</a></nav>
+  <p>© 2026 Ilé. Concept designed & built by <a href="https://x.com/httpsElijahcode">Elijah Savior</a>. Ilé, its listings, partners and figures are fictional.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

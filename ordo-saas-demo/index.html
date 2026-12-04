@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ordo — Team Numbers, Made Obvious</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="wrap navin">
+    <a href="#top" class="logo"><span class="lg"><i></i><i></i><i></i><i></i></span>Ordo.</a>
+    <nav class="pills" id="menu">
+      <a href="#top" class="on">Home</a><a href="#product">Product</a><a href="#features">Features</a><a href="#pricing">Pricing</a>
+    </nav>
+    <a href="#pricing" class="btn or sm hide-m">Sign up for free</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="wrap hero">
+    <div class="htext">
+      <span class="eyebrow rv">Ordo product overview</span>
+      <h1 class="rv">Your team's numbers, made obvious <span class="star" aria-hidden="true">✳</span></h1>
+      <p class="sub rv">Ordo pulls sales, tasks and traffic into one simple dashboard, so small teams can decide in minutes, not meetings.</p>
+      <div class="ctas rv">
+        <a href="#features" class="btn">See how it works <span>→</span></a>
+        <button type="button" class="btn or" id="watch"><span class="play">▶</span> Watch video (1:24)</button>
+      </div>
+      <a href="#logos" class="scroll rv"><span class="mouse"></span>Scroll down for more</a>
+    </div>
+
+    <div class="hart rv" aria-hidden="true">
+      <div class="cardx sales">
+        <div class="ch"><b>Sales overview</b><span class="tagk" id="salesTag">This week</span></div>
+        <div class="sbars" id="sbars"></div>
+        <div class="sx"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+      </div>
+      <div class="cardx tasks">
+        <div class="ch"><b>Today's tasks</b><span class="count" id="tcount">2/4</span></div>
+        <ul id="tlist"></ul>
+      </div>
+      <div class="sticker">
+        <svg viewBox="0 0 100 100"><defs><path id="circ" d="M50 50m-36 0a36 36 0 1 1 72 0a36 36 0 1 1-72 0"/></defs><text><textPath href="#circ">MADE FOR SMALL TEAMS • MADE FOR SMALL TEAMS •</textPath></text></svg>
+        <span>✳</span>
+      </div>
+      <svg class="squig" viewBox="0 0 80 40"><path d="M4 30c10-18 20 8 30-6s18-10 22 0 14 4 20-10"/></svg>
+    </div>
+  </section>
+
+  <!-- LOGOS -->
+  <section class="band" id="logos">
+    <div class="wrap">
+      <div class="lhead rv"><h2>Built for teams of <span class="o">2 to 200</span></h2><a href="#features" class="link">Learn more →</a></div>
+      <div class="logos rv">
+        <span>◆ Fieldwork</span><span>R O A M</span><span>● Northbeam</span><span>tidal<em>house</em></span><span>PARCEL</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT -->
+  <section class="wrap sec split" id="product">
+    <div>
+      <span class="eyebrow rv">Why Ordo</span>
+      <h2 class="rv">Answers the moment<br>you need them.</h2>
+      <p class="sub rv">Connect the tools you already use and Ordo turns them into <mark>clear, daily answers</mark>. No spreadsheets, no setup calls.</p>
+      <div class="stats">
+        <div class="rv"><b><span class="ic">◉</span><span data-n="5" data-s=" min">0</span></b><p>Average setup time, from sign-up to first dashboard.</p></div>
+        <div class="rv"><b><span class="ic">✦</span><span data-n="40" data-s="+">0</span></b><p>Integrations with tools like Stripe, Sheets and Notion.</p></div>
+      </div>
+    </div>
+    <div class="pvis rv" aria-hidden="true">
+      <div class="cardx visit">
+        <div class="ch"><small>Weekly visitors</small><span class="pill up">+12.4%</span></div>
+        <b class="vnum" id="vnum">32,827</b>
+        <svg viewBox="0 0 300 110" preserveAspectRatio="none"><path class="area" id="varea"/><path class="vl" id="vline"/></svg>
+        <div class="vfoot"><span>Visit dashboard</span><span>→</span></div>
+      </div>
+      <div class="cardx mini m1"><span class="lg sm"><i></i><i></i><i></i><i></i></span></div>
+      <div class="cardx mini m2"><b>3</b><small>new deals</small></div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="wrap sec" id="features">
+    <div class="fhead">
+      <h2 class="rv">Learn about our product<br>and core features</h2>
+      <p class="sub rv">We keep Ordo small on purpose. Every feature earns its place by saving your team time.</p>
+    </div>
+    <div class="feats">
+      <article class="feat rv">
+        <span class="fi">✦</span><h3>One clean dashboard</h3>
+        <p>Sales, tasks and traffic side by side, updated in real time.</p>
+        <ul><li>Drag-and-drop widgets</li><li>Shareable read-only links</li></ul>
+      </article>
+      <article class="feat rv">
+        <span class="fi">◐</span><h3>Daily digest</h3>
+        <p>A two-minute summary in your inbox every morning, written in plain English.</p>
+        <ul><li>What changed and why</li><li>Slack or email delivery</li></ul>
+      </article>
+      <article class="feat rv">
+        <span class="fi">⚑</span><h3>Goals & alerts</h3>
+        <p>Set a target once. Ordo nudges you when you're on track or slipping.</p>
+        <ul><li>Weekly and monthly goals</li><li>Smart threshold alerts</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="band sec2" id="pricing">
+    <div class="wrap">
+      <h2 class="center rv">Simple pricing, <span class="o">no surprises</span></h2>
+      <p class="sub center rv">Start free. Upgrade when your team grows.</p>
+      <div class="plans">
+        <div class="plan rv">
+          <h3>Free</h3><div class="price">$0<small>/month</small></div>
+          <p>For solo founders trying Ordo out.</p>
+          <ul><li>1 dashboard</li><li>3 integrations</li><li>Weekly digest</li></ul>
+          <a href="#cta" class="btn full">Start free</a>
+        </div>
+        <div class="plan pop rv">
+          <span class="badge">Popular</span>
+          <h3>Team</h3><div class="price">$19<small>/month</small></div>
+          <p>For small teams that move fast.</p>
+          <ul><li>Unlimited dashboards</li><li>All 40+ integrations</li><li>Daily digest + alerts</li><li>Up to 15 seats</li></ul>
+          <a href="#cta" class="btn or full">Try Team free for 14 days</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="wrap sec" id="cta">
+    <div class="cta rv">
+      <h2>Stop guessing.<br>Start knowing.</h2>
+      <p>Set up your first dashboard in five minutes. No card needed.</p>
+      <form class="cform" id="ctaForm" novalidate>
+        <input type="email" id="cemail" placeholder="you@company.com" aria-label="Work email">
+        <button class="btn" type="submit">Get started →</button>
+      </form>
+      <p class="cmsg" id="cmsg" role="status"></p>
+      <span class="cstar" aria-hidden="true">✳</span>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <a href="#top" class="logo"><span class="lg"><i></i><i></i><i></i><i></i></span>Ordo.</a>
+  <nav><a href="#product">Product</a><a href="#features">Features</a><a href="#pricing">Pricing</a></nav>
+  <p>© 2026 Ordo. Concept designed & built by <a href="https://x.com/httpsElijahcode">Elijah Savior</a>. Ordo and the brands shown are fictional.</p>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Product video" hidden>
+  <div class="mbox">
+    <button class="mclose" id="mclose" aria-label="Close">✕</button>
+    <div class="mvid"><span class="play big">▶</span><p>Product video placeholder.<br>Drop your own walkthrough here.</p></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

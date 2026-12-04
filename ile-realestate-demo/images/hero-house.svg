@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 800" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe2b0"/><stop offset=".6" stop-color="#f2a65e"/><stop offset="1" stop-color="#c46f33"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd59a"/><stop offset="1" stop-color="#b8652e"/></linearGradient>
+<linearGradient id="ref" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/><stop offset=".7" stop-color="#fff" stop-opacity=".15"/></linearGradient>
+<linearGradient id="slab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9e6e2"/><stop offset="1" stop-color="#9d9893"/></linearGradient>
+<linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b4540"/><stop offset="1" stop-color="#1e1b19"/></linearGradient>
+<linearGradient id="fadeW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="rm"><rect x="0" y="600" width="1400" height="200" fill="url(#fadeW)"/></mask>
+<filter id="bl"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<!-- back wall -->
+<rect x="250" y="300" width="760" height="300" fill="#6b625b"/>
+<!-- upper glass -->
+<rect x="290" y="322" width="640" height="128" fill="url(#g1)"/><rect x="386.0" y="416" width="115.19999999999999" height="22" rx="6" fill="#7a4a28" opacity=".5"/><rect x="674.0" y="404" width="10" height="34" fill="#7a4a28" opacity=".45"/><rect x="642.0" y="400" width="60" height="6" fill="#7a4a28" opacity=".45"/><rect x="494.8" y="334" width="256.0" height="4" rx="2" fill="#fff4d8" opacity=".9"/><rect x="290" y="322" width="3" height="128" fill="#4a3a2e" opacity=".6"/><rect x="381" y="322" width="3" height="128" fill="#4a3a2e" opacity=".6"/><rect x="472" y="322" width="3" height="128" fill="#4a3a2e" opacity=".6"/><rect x="563" y="322" width="3" height="128" fill="#4a3a2e" opacity=".6"/><rect x="654" y="322" width="3" height="128" fill="#4a3a2e" opacity=".6"/><rect x="745" y="322" width="3" height="128" fill="#4a3a2e" opacity=".6"/><rect x="836" y="322" width="3" height="128" fill="#4a3a2e" opacity=".6"/><rect x="927" y="322" width="3" height="128" fill="#4a3a2e" opacity=".6"/><rect x="290" y="322" width="640" height="128" fill="url(#ref)" opacity=".35"/>
+<!-- top slab -->
+<rect x="70" y="280" width="1060" height="42" fill="url(#slab)"/><rect x="70" y="318" width="1060" height="6" fill="#6f6964"/>
+<!-- mid slab -->
+<rect x="150" y="450" width="900" height="26" fill="url(#slab)"/><rect x="150" y="472" width="900" height="5" fill="#6f6964"/>
+<!-- lower glass -->
+<rect x="230" y="477" width="640" height="113" fill="url(#g2)"/><rect x="326.0" y="556" width="115.19999999999999" height="22" rx="6" fill="#7a4a28" opacity=".5"/><rect x="614.0" y="544" width="10" height="34" fill="#7a4a28" opacity=".45"/><rect x="582.0" y="540" width="60" height="6" fill="#7a4a28" opacity=".45"/><rect x="434.8" y="489" width="256.0" height="4" rx="2" fill="#fff4d8" opacity=".9"/><rect x="230" y="477" width="3" height="113" fill="#4a3a2e" opacity=".6"/><rect x="321" y="477" width="3" height="113" fill="#4a3a2e" opacity=".6"/><rect x="412" y="477" width="3" height="113" fill="#4a3a2e" opacity=".6"/><rect x="503" y="477" width="3" height="113" fill="#4a3a2e" opacity=".6"/><rect x="594" y="477" width="3" height="113" fill="#4a3a2e" opacity=".6"/><rect x="685" y="477" width="3" height="113" fill="#4a3a2e" opacity=".6"/><rect x="776" y="477" width="3" height="113" fill="#4a3a2e" opacity=".6"/><rect x="867" y="477" width="3" height="113" fill="#4a3a2e" opacity=".6"/><rect x="230" y="477" width="640" height="113" fill="url(#ref)" opacity=".35"/>
+<rect x="870" y="477" width="140" height="113" fill="#5a524c"/>
+<!-- deck -->
+<rect x="120" y="590" width="1000" height="14" fill="#cfc8c0"/><rect x="120" y="604" width="1000" height="6" fill="#7c766f"/>
+<!-- loungers -->
+<g fill="#d9d2c9"><rect x="920" y="560" width="120" height="22" rx="10"/><rect x="1050" y="565" width="110" height="20" rx="10"/><rect x="1170" y="570" width="100" height="18" rx="9"/></g>
+<!-- water -->
+<rect x="0" y="610" width="1400" height="190" fill="url(#water)"/>
+<g mask="url(#rm)" filter="url(#bl)" transform="translate(0 1220) scale(1 -1)" opacity=".55">
+<rect x="290" y="322" width="640" height="128" fill="url(#g1)"/><rect x="230" y="477" width="640" height="113" fill="url(#g2)"/><rect x="70" y="280" width="1060" height="42" fill="#bbb"/>
+</g>
+<g stroke="#fff" stroke-opacity=".12" stroke-width="2"><path d="M200 660h300M650 690h260M300 730h420M900 650h200"/></g>
+<!-- tree -->
+<g fill="#2f2b25"><rect x="1235" y="400" width="10" height="210"/>
+<circle cx="1240" cy="380" r="70"/><circle cx="1190" cy="420" r="55"/><circle cx="1300" cy="430" r="60"/><circle cx="1260" cy="320" r="50"/><circle cx="1330" cy="360" r="45"/><circle cx="1180" cy="350" r="40"/></g>
+<g fill="#3d372f"><circle cx="1215" cy="365" r="30"/><circle cx="1290" cy="395" r="34"/></g>
+</svg>
