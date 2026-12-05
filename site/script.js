@@ -33,7 +33,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // mark scroll reveals
     const mark = (sel, step = true) => document.querySelectorAll(sel).forEach((el, k) => { el.classList.add('rise'); if (step) el.style.setProperty('--d', k % 4); });
     mark('.hero .avail, .hero .btn', true);
-    mark('.services > div'); mark('.proj'); mark('.facts > div'); mark('.about p', false); mark('.divider, .cta .row', false);
+    mark('.services > div'); mark('.proj'); mark('.facts > div'); mark('.about p', false); mark('.divider, .cta .row, .cta .malt', false);
     document.querySelector('.portrait')?.classList.add('rise');
 
     const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .15, rootMargin: '0px 0px -40px 0px' });

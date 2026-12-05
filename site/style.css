@@ -485,6 +485,67 @@ h2 .soft {
   justify-content: center;
   gap: 10px;
 }
+/* buy me a malt */
+.malt {
+  margin: 20px 0 0;
+  font-size: 14px;
+  color: var(--mute);
+}
+.malt a,
+.maltlink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+.malt a {
+  position: relative;
+  color: var(--ink);
+  font-weight: 500;
+  margin-left: 4px;
+}
+.malt a::after {
+  content: "";
+  position: absolute;
+  left: 22px;
+  right: 0;
+  bottom: -3px;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s var(--ease);
+}
+.malt a:hover::after,
+.malt a:focus-visible::after {
+  transform: scaleX(1);
+}
+.bottle {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transform-origin: 50% 90%;
+  transition: transform 0.45s var(--ease);
+}
+.maltlink .bottle {
+  width: 13px;
+  height: 13px;
+}
+.malt a:hover .bottle,
+.maltlink:hover .bottle {
+  transform: rotate(-14deg);
+}
+.malt .arr {
+  display: inline-block;
+  transition: transform 0.35s var(--ease);
+}
+.malt a:hover .arr {
+  transform: translateX(4px);
+}
 .foot {
   display: flex;
   flex-wrap: wrap;
@@ -698,6 +759,9 @@ h2 .soft {
   }
 }
 @media (max-width: 600px) {
+  .malt a {
+    margin: 6px 0 0;
+  }
   .top {
     justify-content: center;
     text-align: center;
